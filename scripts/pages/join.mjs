@@ -37,8 +37,9 @@ function registrationForm({ t, lang, kind, privacyHref, termsHref, email }) {
       : [
           input({ form: kind, name: "playerName", label: k.playerName, wide: true }),
           select({ form: kind, name: "birthYear", label: k.birthYear, options: birthYearOptions(t), choose: f.choose }),
+          input({ form: kind, name: "city", label: k.city, autocomplete: "address-level2" }),
           select({ form: kind, name: "position", label: k.position, options: k.positions.map((p) => [p, p]), choose: f.choose }),
-          input({ form: kind, name: "secondaryPositions", label: k.secondaryPositions, wide: true, required: false }),
+          input({ form: kind, name: "secondaryPositions", label: k.secondaryPositions, required: false }),
           radios({ form: kind, name: "dominantFoot", label: k.dominantFoot, options: k.feet.map((p) => [p, p]) }),
           input({ form: kind, name: "currentClub", label: k.currentClub, hint: k.currentClubHint, list: "player-club-names", wide: true }),
           input({ form: kind, name: "pastTeams", label: k.pastTeams, wide: true, maxlength: 200, required: false }),

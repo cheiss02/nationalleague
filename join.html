@@ -187,10 +187,15 @@
     <select id="players-birthYear" name="birthYear" required aria-describedby="players-birthYear-error"><option value="">Select…</option><option value="2010">2010 · U17</option><option value="2011">2011 · U17</option><option value="2012">2012 · U15</option><option value="2013">2013 · U15</option><option value="2014">2014 · U13</option><option value="2015">2015 · U13</option><option value="2016">2016 · U11</option><option value="2017">2017 · U11</option></select>
     <p class="field-error" id="players-birthYear-error" hidden></p>
   </div><div class="form-field">
+    <label for="players-city">City</label>
+    
+    <input id="players-city" name="city" type="text" required maxlength="120" autocomplete="address-level2" aria-describedby="players-city-error">
+    <p class="field-error" id="players-city-error" hidden></p>
+  </div><div class="form-field">
     <label for="players-position">Main position</label>
     <select id="players-position" name="position" required aria-describedby="players-position-error"><option value="">Select…</option><option value="Goalkeeper">Goalkeeper</option><option value="Defender">Defender</option><option value="Midfielder">Midfielder</option><option value="Forward">Forward</option></select>
     <p class="field-error" id="players-position-error" hidden></p>
-  </div><div class="form-field is-wide">
+  </div><div class="form-field">
     <label for="players-secondaryPositions">Secondary positions <span class="field-optional">(optional)</span></label>
     
     <input id="players-secondaryPositions" name="secondaryPositions" type="text" maxlength="120" autocomplete="off" aria-describedby="players-secondaryPositions-error">

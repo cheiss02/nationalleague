@@ -181,6 +181,7 @@ export const translations = {
         "players": {
           "playerName": "Player's full name",
           "birthYear": "Birth year",
+          "city": "City",
           "position": "Main position",
           "positions": [
             "Goalkeeper",
@@ -564,6 +565,7 @@ export const translations = {
         "players": {
           "playerName": "Nombre completo del jugador",
           "birthYear": "Año de nacimiento",
+          "city": "Ciudad",
           "position": "Posición principal",
           "positions": [
             "Portero",
